@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning MERN-Stack 
+🌱 Ex-Intern @ Amgen, currently building projects 
 
 
 ## 🌐 Socials:
